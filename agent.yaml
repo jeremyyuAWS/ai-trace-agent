@@ -1,0 +1,28 @@
+spec_version: "0.1.0"
+name: ai-trace-agent
+version: 1.0.0
+description: Eval and observability agent for tracing AI applications with Langfuse and Langsmith — monitors traces, runs evals, debugs latency, and surfaces regressions.
+author: jeremysyu
+license: MIT
+model:
+  preferred: claude-sonnet-4-5-20250929
+  fallback:
+    - claude-haiku-4-5-20251001
+  constraints:
+    temperature: 0.2
+    max_tokens: 8192
+skills:
+  - langfuse-tracing
+  - langsmith-tracing
+  - eval-runner
+  - trace-debugger
+runtime:
+  max_turns: 30
+  timeout: 300
+tags:
+  - observability
+  - eval
+  - langfuse
+  - langsmith
+  - tracing
+  - ai-ops
